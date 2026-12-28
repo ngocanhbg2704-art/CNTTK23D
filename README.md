@@ -4,6 +4,61 @@
 
 Thư mục nộp bài tập và đồ án của sinh viên lớp **Phát triển ứng dụng phân tán** (K23.K1.D2.2627.CNTT K23D).
 
+## 📢 THÔNG BÁO: BÀI KIỂM TRA THƯỜNG XUYÊN SỐ 2
+
+Học phần Phát triển ứng dụng phân tán, lớp CNTT K23D
+
+### 1. ĐỀ BÀI
+
+Lớp có 2 đề, mỗi sinh viên làm đúng đề được phát:
+
+- Đề 05: Chuẩn bị suất ăn (mã ghi trong tên: De05)
+- Đề 06: Cấp vé hội thảo (mã ghi trong tên: De06)
+
+Thời gian làm bài: 45 phút.
+
+### 2. HẠN NỘP
+
+Trước 15h30 ngày 28/12/2026. Pull Request và commit cuối cùng đều phải trước giờ này.
+
+**⚠️ KHÔNG NỘP ĐÚNG HẠN: 0 ĐIỂM.**
+
+### 3. NƠI NỘP
+
+https://github.com/PTUDPTK23/CNTTK23D
+
+### 4. CÁCH NỘP
+
+Bước 1: Vào fork của mình, bấm Sync fork (chưa có fork thì bấm Fork).
+
+Bước 2: Trong thư mục `<Họ và tên> - <MSSV>` của mình, tạo thư mục KT2_De05 hoặc KT2_De06 theo đề được phát.
+
+Bước 3: Chép toàn bộ solution .NET vào đó, gồm project máy khách, dịch vụ gRPC, worker và tệp .proto dùng chung. KHÔNG nộp bin/, obj/, .vs/.
+
+Bước 4: Commit và push:
+
+```
+git add .
+git commit -m "KT2 - De05 - <MSSV> - <Họ và tên>"
+git push
+```
+
+Bước 5: Tạo Pull Request vào nhánh main, tiêu đề đúng mẫu:
+
+```
+KT2 - De05 - dtc245200xxx - Nguyễn Văn A
+```
+
+(làm đề 06 thì thay De05 bằng De06)
+
+### 5. LƯU Ý
+
+- Ghi đúng mã đề ở cả tên thư mục, commit và tiêu đề Pull Request.
+- KHÔNG đặt tiêu đề là "Bai2" hay "Bài 2", hệ thống sẽ nhầm với Bài 2 cũ.
+- Nếu có bình luận tự động yêu cầu đổi tiêu đề theo mẫu "Bai..." thì BỎ QUA.
+- Chỉ thêm/sửa file trong thư mục của mình.
+- Cần sửa bài thì push thêm vào Pull Request cũ, không tạo cái mới, và phải xong trước 15h30.
+
 📢 Thông báo – Bài 6: RabbitMQ và Worker Service (cập nhật 18/12/2026)
 Hạn nộp (lớp CNTT K23D): đến 11h25 ngày 18/12/2026. Nộp sau 11h25 tối đa 8 điểm. Các bài nộp sau ngày 18/12/2026 tính 0 điểm. Không nộp: 0 điểm. Các bài cũ (Bài 1–5) không chấm.
 
@@ -19,6 +74,14 @@ Mỗi ảnh phải thấy: thao tác, kết quả, đường dẫn thư mục c�
 Thang điểm (tối đa 10): Chạy được 4 (chấm theo ảnh, giảng viên chạy thử một số bài để đối chiếu) · Phá thử có ảnh 2 (4 ca × 0,5) · Giải thích 2 · requests.http 1 · Git & PR 1 · bài nâng cao đúng cộng tối đa 0,5.
 
 Ca phá thử không có ảnh, ảnh không đọc được hoặc không khớp bảng: 0 điểm ca đó. Dùng ảnh của bạn khác, ảnh trong slide hoặc tài liệu giảng viên: 0 điểm tiêu chí phá thử. Giảng viên có thể yêu cầu chạy lại hoặc quay video ngắn để đối chiếu. Phúc khảo trong 3 ngày sau khi công bố điểm, bằng bình luận trên PR.
+## 📢 Thông báo – Bài 7: Event-driven và pub/sub
+
+- **Hạn nộp (lớp CNTT K23D):** đến **11h25 ngày 25/12/2026**. **Không nộp đúng hạn: 0 điểm.**
+- Tên PR: `Bai7 - MSSV - Họ tên`; chỉ sửa trong thư mục của mình.
+- Thang 10: Chạy được 4 · Phá thử có ảnh 2 · Giải thích 2 · `requests.http` 1 · Git & PR 1; cộng tối đa 0,5.
+- Tiêu chí đầy đủ: [TieuChiCham_Bai7.md](TieuChiCham_Bai7.md)
+- Bảng điểm tạm: [BangDiem_Bai7.md](BangDiem_Bai7.md)
+
 ## Hướng dẫn nộp bài (Fork + Pull Request)
 > Sinh viên chỉ có quyền **xem** repo này, **không push trực tiếp** được. Mọi bài nộp đều gửi qua **Pull Request (PR)**; giảng viên kiểm tra rồi mới gộp vào.
 
